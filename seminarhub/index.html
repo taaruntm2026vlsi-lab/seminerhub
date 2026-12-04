@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SeminarHub – College Seminar Registration Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">SH</span>
+        <div>
+          <h1>SeminarHub</h1>
+          <p class="tagline">College Seminar Registration Portal</p>
+        </div>
+      </div>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#seminars">Seminars</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Explore Upcoming Campus Seminars</h2>
+      <p>
+        Discover guest lectures, technical workshops, and research talks hosted across departments.
+        Pick a seminar below and complete the registration form to reserve your seat.
+      </p>
+    </section>
+
+    <section id="seminars" class="seminars-section" aria-labelledby="seminars-heading">
+      <div class="section-header">
+        <h2 id="seminars-heading">Upcoming Seminars</h2>
+        <p>Click <strong>Register for This Seminar</strong> on any card to pre-fill the form.</p>
+      </div>
+
+      <div class="seminar-grid">
+        <article class="seminar-card">
+          <div class="seminar-meta">
+            <span class="dept-tag">Computer Science</span>
+            <time datetime="2026-12-12">Dec 12, 2026</time>
+          </div>
+          <h3>Practical AI &amp; Edge Machine Learning</h3>
+          <p class="speaker">Speaker: Dr. Ananya Rao · AI Research Lab</p>
+          <p class="description">
+            Learn how lightweight neural networks are quantized and deployed on microcontrollers
+            and mobile devices for real-time inference.
+          </p>
+          <div class="card-footer">
+            <span class="venue">Auditorium Block A · 10:30 AM</span>
+            <button
+              type="button"
+              class="btn-secondary select-seminar-btn"
+              data-seminar="Practical AI & Edge Machine Learning"
+              data-date="2026-12-12"
+            >
+              Register for This Seminar
+            </button>
+          </div>
+        </article>
+
+        <article class="seminar-card">
+          <div class="seminar-meta">
+            <span class="dept-tag">Electronics &amp; VLSI</span>
+            <time datetime="2026-12-16">Dec 16, 2026</time>
+          </div>
+          <h3>Modern RISC-V Chip Design Workflow</h3>
+          <p class="speaker">Speaker: Prof. Vikram Mehta · Semiconductor Systems</p>
+          <p class="description">
+            An end-to-end walkthrough from RTL design and verification to synthesis and timing
+            closure using open-source EDA toolchains.
+          </p>
+          <div class="card-footer">
+            <span class="venue">ECE Seminar Hall · 2:00 PM</span>
+            <button
+              type="button"
+              class="btn-secondary select-seminar-btn"
+              data-seminar="Modern RISC-V Chip Design Workflow"
+              data-date="2026-12-16"
+            >
+              Register for This Seminar
+            </button>
+          </div>
+        </article>
+
+        <article class="seminar-card">
+          <div class="seminar-meta">
+            <span class="dept-tag">Cybersecurity</span>
+            <time datetime="2026-12-20">Dec 20, 2026</time>
+          </div>
+          <h3>Securing Web Apps Against Modern Threats</h3>
+          <p class="speaker">Speaker: Neha Kulkarni · Security Architect</p>
+          <p class="description">
+            Hands-on discussion of authentication pitfalls, OWASP Top 10 vulnerabilities,
+            and practical defense strategies for student projects.
+          </p>
+          <div class="card-footer">
+            <span class="venue">Innovation Center · 11:00 AM</span>
+            <button
+              type="button"
+              class="btn-secondary select-seminar-btn"
+              data-seminar="Securing Web Apps Against Modern Threats"
+              data-date="2026-12-20"
+            >
+              Register for This Seminar
+            </button>
+          </div>
+        </article>
+
+        <article class="seminar-card">
+          <div class="seminar-meta">
+            <span class="dept-tag">Career &amp; Research</span>
+            <time datetime="2027-01-08">Jan 8, 2027</time>
+          </div>
+          <h3>Writing &amp; Publishing Undergraduate Research</h3>
+          <p class="speaker">Speaker: Dr. R. Subramanian · Dean of Research</p>
+          <p class="description">
+            Guidance on framing research questions, conducting literature reviews, and
+            preparing conference papers for IEEE and ACM venues.
+          </p>
+          <div class="card-footer">
+            <span class="venue">Central Library Hall · 3:30 PM</span>
+            <button
+              type="button"
+              class="btn-secondary select-seminar-btn"
+              data-seminar="Writing & Publishing Undergraduate Research"
+              data-date="2027-01-08"
+            >
+              Register for This Seminar
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="register" class="register-section" aria-labelledby="register-heading">
+      <div class="section-header">
+        <h2 id="register-heading">Student Registration Form</h2>
+        <p>Fill in your details and choose a valid upcoming date (past dates are not allowed).</p>
+      </div>
+
+      <form id="registration-form" class="registration-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="student-name">Full Name</label>
+            <input
+              type="text"
+              id="student-name"
+              name="studentName"
+              placeholder="e.g., Tarun Kumar"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="student-id">Student Roll / ID</label>
+            <input
+              type="text"
+              id="student-id"
+              name="studentId"
+              placeholder="e.g., 2026CS104"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="student-email">College Email</label>
+            <input
+              type="email"
+              id="student-email"
+              name="studentEmail"
+              placeholder="e.g., tarun@college.edu"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+              <option value="">-- Select Department --</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Electronics & VLSI">Electronics &amp; VLSI</option>
+              <option value="Mechanical Engineering">Mechanical Engineering</option>
+              <option value="Civil Engineering">Civil Engineering</option>
+              <option value="Information Technology">Information Technology</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="seminar-select">Select Seminar</label>
+            <select id="seminar-select" name="seminar" required>
+              <option value="">-- Choose a Seminar --</option>
+              <option value="Practical AI & Edge Machine Learning">Practical AI &amp; Edge Machine Learning</option>
+              <option value="Modern RISC-V Chip Design Workflow">Modern RISC-V Chip Design Workflow</option>
+              <option value="Securing Web Apps Against Modern Threats">Securing Web Apps Against Modern Threats</option>
+              <option value="Writing & Publishing Undergraduate Research">Writing &amp; Publishing Undergraduate Research</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="seminar-date">Preferred Attendance Date</label>
+            <input
+              type="date"
+              id="seminar-date"
+              name="seminarDate"
+              required
+            >
+            <small id="date-hint" class="field-hint">Select today or a future date.</small>
+          </div>
+        </div>
+
+        <p id="form-error" class="form-message error-message" role="alert" hidden></p>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Complete Registration</button>
+          <button type="reset" class="btn-ghost">Clear Form</button>
+        </div>
+      </form>
+
+      <div id="registration-success" class="form-message success-message" role="status" aria-live="polite" hidden>
+        <h3>Registration Successful!</h3>
+        <p id="success-details"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 SeminarHub · College Seminar Registration Portal</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
